@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Next-Token Surprisal Can and Cannot See: A Registered Null Result on Measuring Narrative Reorganization in a Language Model</title>
+<meta name="citation_title" content="What Next-Token Surprisal Can and Cannot See: A Registered Null Result on Measuring Narrative Reorganization in a Language Model">
+<meta name="citation_author" content="Bruyn, Saskia">
+<meta name="citation_publication_date" content="2026/10/14">
+<meta name="citation_pdf_url" content="https://theaipsychologyproject.com/papers/bruyn-2026-what-next-token-surprisal-can-and-cannot-see.pdf">
+<meta name="citation_abstract_html_url" content="https://theaipsychologyproject.com/papers/what-next-token-surprisal-can-and-cannot-see.html">
+<meta name="citation_doi" content="10.5281/zenodo.23340596">
+<meta name="citation_language" content="en">
+<meta name="citation_technical_report_institution" content="The AI Psychology Project">
+<link rel="stylesheet" href="../style.css">
+
+</head>
+<body>
+<header class="site"><a class="name" href="../index.html">The AI Psychology Project</a><nav><a href="../index.html">About</a><a href="../publications.html" aria-current="page">Publications</a></nav></header>
+<main>
+<article class="paper">
+<p class="kind">Registered null result &middot; 14 October 2026</p>
+<h1>What Next-Token Surprisal Can and Cannot See: A Registered Null Result on Measuring Narrative Reorganization in a Language Model</h1>
+<p class="author">Saskia Bruyn</p>
+<p class="actions"><a class="button" href="bruyn-2026-what-next-token-surprisal-can-and-cannot-see.pdf" data-goatcounter-click="download/what-next-token-surprisal-can-and-cannot-see" data-goatcounter-title="PDF: What Next-Token Surprisal Can and Cannot See: A Registered Null Result on Measuring Narrative Reorganization in a Language Model">Read the paper (PDF)</a> <a href="https://doi.org/10.5281/zenodo.23340596">doi:10.5281/zenodo.23340596</a></p>
+<!-- In plain words: Cowork's draft of 22 Oct 2026, for Saskia to edit -->
+<section class="intro"><h2>In plain words</h2><p>When a model reads a story, we can measure how surprised it is by each next word. We expected the twist in a story to leave a clear mark there. It didn&#x27;t. Along the way we also found that the model we had registered reads ordinary prose strangely, so we reran the study on a second model, and the result was still no effect. This paper reports that null result in full. Not finding something is a finding too, and it tells us to look elsewhere: deeper inside the model.</p></section>
+<section class="abstract"><h2>Abstract</h2><p>We tested whether semantic reorganization, the “reveal” moment in which new information reframes previously read material, leaves a measurable trace in per-token surprisal when a large language model reads short narrative texts. Ten matched stimulus pairs were constructed with byte-identical openings diverging into a reveal continuation (reframing the opening) or a neutral continuation (extending it without reframing). Predictions were registered before any data collection. Version 1 of this paper reported the registered model, Gemma 4 31B-it, as reading reveal continuations more cheaply than neutral ones and attributed this to in-context repetition. An audit for this version found that the measurement code was correct and its numbers reproduce exactly, but that the registered model is unsuitable as the instrument: it reads plain narrative prose at about 9 bits per token in two independent implementations, where four other instruct models read the same texts at about 3 bits, and its errors are confident and partly perseverative. The registered design presented this instruct model with raw text, outside the chat format it is trained on; inside that format it reads better but still abnormally, and the base (pretrained) checkpoint of the same model reads the texts normally, which places the problem in instruction tuning. The registered run&#x27;s contrasts are reported but cannot be interpreted. The frozen stimuli were therefore rerun, as a declared deviation from the registration, on Qwen3.8 27B, which reads them normally. In that run neither the trigger prediction nor the post-region hypothesis holds: mean trigger contrast −0.48 bits and mean post contrast −0.27 bits, each positive in four of ten pairs. The reversed effect, its repetition mechanism, and the calibration account of version 1 are withdrawn. The null is reported in full, per the research program&#x27;s standing practice (Bruyn, 2026).</p></section>
+<section><h2>Data and materials</h2><ul class="links"><li><a href="https://doi.org/10.5281/zenodo.23340597">Data, code and audit</a></li><li><a href="https://doi.org/10.5281/zenodo.23340597">Preregistration (in the data record)</a></li></ul></section>
+<p class="back"><a href="../publications.html">&larr; All publications</a></p>
+</article>
+</main>
+<footer class="site"><img class="signature" src="../footer_lines.svg" alt="">Saskia Bruyn &middot; The AI Psychology Project (TAIP) &middot; <a href="https://orcid.org/0009-0005-4456-8735">ORCID</a></footer>
+</body>
+</html>
