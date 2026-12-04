@@ -63,6 +63,6 @@ footer.site {
 @media (max-width: 480px) { body { font-size: 17px; } h1 { font-size: 1.55rem; } }
 footer.site .signature { display: block; width: 100%; height: 40px; margin: 0 0 0.75rem; }
 footer.site:has(.signature) { border-top: none; }   /* the two lines are the divider */
-/* The homepage illustration (Saskia's drawing, 4 Dec 2026): a light and a dark version, square. */
+/* The homepage illustration (Saskia's drawing, 4 Dec 2026): a light and a dark version, as wide as the text (1344 x 448, twice the column for sharp screens; 4 Dec). */
 .hero { display: block; margin: 1.25rem 0 1.75rem; }
-.hero img { display: block; width: 100%; max-width: 22rem; height: auto; margin: 0 auto; }
+.hero img { display: block; width: 100%; height: auto; }
